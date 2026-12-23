@@ -29,6 +29,13 @@ San Francisco · November 14–20, 2026 ·
 <a href="https://datatracker.ietf.org/meeting/127/agenda/">full agenda</a>
 </div>
 
+
+<!-- workslides-metadata
+meeting_context:
+  source_type: mcp
+  source_name: mcp-503-cswg-workshop-status
+-->
+
 ???
 This is a trip report from IETF 127 in San Francisco. I am not trying to
 summarize the whole meeting. I selected eleven topics related to the standards
